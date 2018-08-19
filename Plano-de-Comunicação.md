@@ -26,6 +26,12 @@ Reserva-se o período noturno, entre 20h-22h, durante a semana, para realizaçã
 
 # 4. Comunicação externa
 
+A comunicação feita com a professora das disciplinas é realizada utilizando as ferramentas github e telegram, bem como por meio de comunicação presencial durante o período das aulas que transcorrem de 14h as 18h as terças e quintas.
+
+## 4.2. Comunicação com o cliente
+
+a  definir (Telegram e reuniões presenciais)
+
 # Referências Bibliográficas
 
 PMBOK, GUIA. "Um guia do conhecimento em gerenciamento de projetos." Quarta Edição 123 (2013).
