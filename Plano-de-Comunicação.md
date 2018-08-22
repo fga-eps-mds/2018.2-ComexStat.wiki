@@ -7,8 +7,8 @@ Este documento possui como objetivo orientar o gerenciamento da comunicação do
 |Ferramenta   |Descrição |Finalidade|
 |-------------|----------|----------|
 |Telegram    | Ferramenta para envio de mensagens instantâneas| Comunicação rápida feita para avisos pontuais e dúvidas  |
-|Github   | |  |
-|Drive   | | |
+|Github   | Plataforma para hospedagem e versionamento de código, gerenciamento do time e documentação do projeto  | O github, no aspecto de comunicação, servirá para comunicar e gerenciar o fluxo de trabalho do time, por meio de issues e do quadro kanban |
+|Drive   | Ferramenta para compartilhamento de arquivos|Compartilhamento de materiais de estudo e outras informações mais extensas, para não poluir o grupo do telegram |
 
 # 3. Comunicação interna
 
@@ -18,9 +18,9 @@ Para definição da comunicação interna, cabe ressaltar que apesar dos integra
 
 |Participantes|Método    |Tipo de Reunião    |Horário|Dia   |
 |-------------|----------|-------|-------|------|
-|Time|Presencial| Daily|15:50h |Terça|
-|Time |Presencial| Daily|15:50h |Quinta|
-|Time  |Presencial| Rituais de sprint|9:30h |Sábado|
+|Time|Presencial| Daily|15:50-16:00 |Terça|
+|Time |Presencial| Daily|15:50-16:00 |Quinta|
+|Time  |Presencial| Rituais de sprint(Retrospectiva, Revisão e Planejamento)| 9:30-12:30 |Sábado|
 
 Reserva-se o período noturno, entre 20h-22h, durante a semana, para realização de outras reuniões que podem ser necessárias ao time.
 
@@ -30,7 +30,7 @@ A comunicação feita com a professora das disciplinas é realizada utilizando a
 
 ## 4.2. Comunicação com o cliente
 
-a  definir (Telegram e reuniões presenciais)
+A comunicação com o cliente será efetuada por meio de telegram, para marcação de reuniões e dúvidas pontuais, porém apenas o **Engenheiro de Produto** terá essa tarefa. As reuniões presenciais serão marcadas a depender da disponibilidade da maioria do time e do cliente, sendo necessária acontecer uma vez por semana.
 
 # Referências Bibliográficas
 
